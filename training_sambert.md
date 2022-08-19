@@ -116,7 +116,7 @@ CUDA_VISIBLE_DEVICES=0 python kantts/bin/train_sambert.py --model_config YOUR_MO
 If your GPU devices are enough, you can use distributed training, which is a lot faster than single GPU training. For example, assign GPU device indexes with `CUDA_VISIBLE_DEVICES` system variable, `--nproc_per_node` denotes the count of GPU devices.
 
 ```bash
-CUDA_VISIBLE_DEVICES=0,1,2,4 python -m pytorch.distributed.launch --nproc_per_node=4 kantts/bin/train_sambert.py --audio_config YOUR_AUDIO_CONFIG --model_config YOUR_MODEL_CONFIG  --root_dir ~OUTPUT_DATA_FEATURE_PATH --stage_dir TRAINING_STAGE_PATH
+CUDA_VISIBLE_DEVICES=0,1,2,4 python -m pytorch.distributed.launch --nproc_per_node=4 kantts/bin/train_sambert.py --model_config YOUR_MODEL_CONFIG  --root_dir OUTPUT_DATA_FEATURE_PATH --stage_dir TRAINING_STAGE_PATH
 ```
 
 #### Resume training
@@ -125,7 +125,7 @@ CUDA_VISIBLE_DEVICES=0,1,2,4 python -m pytorch.distributed.launch --nproc_per_no
 
 ```bash
 # The --root_dir can be multiple args for universal vococer training
-CUDA_VISIBLE_DEVICES=0 python kantts/bin/train_sambert.py --audio_config YOUR_AUDIO_CONFIG --model_config YOUR_MODEL_CONFIG  --root_dir ~OUTPUT_DATA_FEATURE_PATH --stage_dir TRAINING_STAGE_PATH --resume_path CHECKPOINT_PATH
+CUDA_VISIBLE_DEVICES=0 python kantts/bin/train_sambert.py --model_config YOUR_MODEL_CONFIG  --root_dir OUTPUT_DATA_FEATURE_PATH --stage_dir TRAINING_STAGE_PATH --resume_path CHECKPOINT_PATH
 ```
 
 After training is done, your `TRAIING_STAGE_PATH` looks like below
@@ -155,12 +155,12 @@ Model checkpoints are stored in `ckpt` directory,
 ```
 
 
-
 ## Inference
 
 Time to test your powerful model, prepare a validation sequence file.
 
 Here we randomly pick 10 sequences from the validation dataset and use them to generate melspec.
+
 ```bash
 cat OUTPUT_DATA_FEATURE_PATH/am_valid.lst | shuf -n 10 > OUTPUT_DATA_FEATURE_PATH/test_sequence.lst
 ```
@@ -175,7 +175,6 @@ Then you'll get the predicted melspec files under `OUTPUT_PATH_TO_STORE_MEL` .
 
 
 
-
 ## Pretrained Model (TODO)
 
 XXXXXX
@@ -187,7 +186,7 @@ XXXXXX
 XXXXXX
 
 
-## References (TODO)
+## References
 
 Our implementation refers to the following repositories and papers.
 
