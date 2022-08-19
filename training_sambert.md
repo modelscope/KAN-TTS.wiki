@@ -190,12 +190,12 @@ XXXXXX
 
 Our implementation refers to the following repositories and papers.
 
-[ming024's FastSpeech2 Implementation] (https://github.com/ming024/FastSpeech2)
+[ming024's FastSpeech2 Implementation](https://github.com/ming024/FastSpeech2)
 
-[FastPitch] (https://arxiv.org/abs/2006.06873)
+[FastPitch](https://arxiv.org/abs/2006.06873)
 
-[FastSpeech2] (https://arxiv.org/abs/2006.04558)
+[FastSpeech2](https://arxiv.org/abs/2006.04558)
 
-[Robutrans] (https://aaai.org/ojs/index.php/AAAI/article/view/6337/6193)
+[Robutrans](https://aaai.org/ojs/index.php/AAAI/article/view/6337/6193)
 
-[Bert] (https://arxiv.org/abs/1810.04805)
+[Bert](https://arxiv.org/abs/1810.04805)
