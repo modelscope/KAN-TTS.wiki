@@ -54,7 +54,7 @@ Currently, we support `mit-style data` only (general data is on the road). Make 
     └── 9000.wav
 ```
 
-**For quick start**: A demo dataset is available on [opentts_tiny_dataset](http://gitlab.alibaba-inc.com/tts-tech/opentts_tiny_dataset).
+**For quick start**: A demo dataset is available on [DAMO.NLS.KAN-TTS.OpenDataset](https://www.modelscope.cn/datasets/modelscope/DAMO.NLS.KAN-TTS.OpenDataset/summary).
 
 Modify audio config to fit your data, the demo config file: `kantts/configs/audio_config_24k.yaml` 
 
