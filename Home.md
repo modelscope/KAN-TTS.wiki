@@ -8,3 +8,5 @@ Welcome to the KAN-TTS wiki!
 * [Sambert turorial](https://github.com/AlibabaResearch/KAN-TTS/wiki/training_sambert)
  
 * [HifiGAN tutorial](https://github.com/AlibabaResearch/KAN-TTS/wiki/training_hifigan)
+
+* [Text to wav manual](https://github.com/AlibabaResearch/KAN-TTS/wiki/text_to_wav_manual)
