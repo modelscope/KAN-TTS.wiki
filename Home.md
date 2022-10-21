@@ -6,6 +6,8 @@ Welcome to the KAN-TTS wiki!
 ## Model training tutorial
 
 * [Sambert turorial](https://github.com/AlibabaResearch/KAN-TTS/wiki/training_sambert)
+
+* [Bert turorial](https://github.com/AlibabaResearch/KAN-TTS/wiki/training_bert)
  
 * [HifiGAN tutorial](https://github.com/AlibabaResearch/KAN-TTS/wiki/training_hifigan)
 
