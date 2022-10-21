@@ -19,7 +19,7 @@ conda activate maas
 
 ## Data processing
 
-Currently, we support `mit-style data` only (general data is on the road). Make sure your data be organized by the structure below.
+We support `mit-style data` and `general data` two data structures. Make sure your data be organized by these structures below.
 
 ### mit-style data
 
@@ -41,7 +41,7 @@ Currently, we support `mit-style data` only (general data is on the road). Make 
 ```
 
 
-### general data (TODO)
+### general data
 
 ```bash
 .
@@ -66,6 +66,7 @@ python kantts/preprocess/data_process.py --voice_input_dir YOUR_DATA_PATH --voic
 Then you get the features for training.
 
 ```bash
+# mit-style data, training stage
 .
 ├── Script.xml
 ├── am_train.lst
@@ -83,16 +84,45 @@ Then you get the features for training.
 
 ```
 
+```bash
+# general data, training stage
+.
+├── Script.xml
+├── am_train.lst
+├── am_valid.lst
+├── badlist.txt
+├── energy/
+├── f0/
+├── mel/
+├── raw_metafile.txt
+├── trim_mel/
+├── trim_wav/
+└── wav/
+
+```
+
 
 ## Training
 
 Our training recipe is config driven, a default Sambert model config can be found `kantts/configs/sambert_24k.yaml`,  you can do some modifications on that config and create your own Sambert model :)
 
+For general data, you can use `kantts/configs/sambert_16k_MAS.yaml` as a reference. The difference between the two configs is that in `kantts/configs/sambert_16k_MAS.yaml` the `MAS` parameter is True.
+
+```bash
+    ...
+    postnet_ffn_inner_dim: 512
+    postnet_dropout: 0.1
+    postnet_shift: 17
+    postnet_lstm_units: 128
+
+    MAS: True   <------ Here is the difference
+    
+    ...
+
+```
 
 
-
-
-One more thing you must notice is that in `kantts/configs/sambert_24k.yaml` , `speaker_list`  field should be modified to the speaker name of your dataset, as below
+One more thing you must notice is that in `kantts/configs/sambert_24k.yaml` or  `kantts/configs/sambert_16k_MAS.yaml` ,`speaker_list`  field should be modified to the speaker name of your dataset, as below
 
 ```yaml
 linguistic_unit: 
