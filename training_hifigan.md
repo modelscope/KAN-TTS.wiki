@@ -19,7 +19,7 @@ conda activate maas
 
 ## Data processing
 
-Currently, we support `mit-style data` only (general data is on the road). Make sure your data be organized by the structure below.
+Make sure your data be organized by the structure below.
 
 ### mit-style data
 
@@ -41,7 +41,7 @@ Currently, we support `mit-style data` only (general data is on the road). Make 
 ```
 
 
-### general data (TODO)
+### general data
 
 ```bash
 .
