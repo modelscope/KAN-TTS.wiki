@@ -153,9 +153,11 @@ CUDA_VISIBLE_DEVICES=0,1,2,4 python -m pytorch.distributed.launch --nproc_per_no
 
 `--resume_path` can be used to resume training with a pre-trained model, or continue training from a previous checkpoint.
 
+`--resume_bert_path` can be used to resume training with a pre-trained bert model. (For bert models' training, see [Bert turorial](https://github.com/AlibabaResearch/KAN-TTS/wiki/training_bert))
+
 ```bash
 # The --root_dir can be multiple args for universal vococer training
-CUDA_VISIBLE_DEVICES=0 python kantts/bin/train_sambert.py --model_config YOUR_MODEL_CONFIG  --root_dir OUTPUT_DATA_FEATURE_PATH --stage_dir TRAINING_STAGE_PATH --resume_path CHECKPOINT_PATH
+CUDA_VISIBLE_DEVICES=0 python kantts/bin/train_sambert.py --model_config YOUR_MODEL_CONFIG  --root_dir OUTPUT_DATA_FEATURE_PATH --stage_dir TRAINING_STAGE_PATH --resume_path CHECKPOINT_PATH --resume_bert_path BERT_CHECKPOINT_PATH
 ```
 
 After training is done, your `TRAIING_STAGE_PATH` looks like below
