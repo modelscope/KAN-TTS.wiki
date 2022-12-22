@@ -17,4 +17,4 @@ If you have any questions, please feel free to contact us.
 
 Scan the QR code to join our DingTalk group.
 
-![KAN-TTS DingTalk group](./resources/images/kantts_dinggroup.png =200x200)
+![KAN-TTS DingTalk group](https://raw.githubusercontent.com/wiki/alibaba-damo-academy/KAN-TTS/resources/images/kantts_dinggroup.png =200x200)
