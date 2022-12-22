@@ -12,3 +12,9 @@ Welcome to the KAN-TTS wiki!
 * [HifiGAN tutorial](https://github.com/AlibabaResearch/KAN-TTS/wiki/training_hifigan)
 
 * [Text to wav manual](https://github.com/AlibabaResearch/KAN-TTS/wiki/text_to_wav_manual)
+
+If you have any questions, please feel free to contact us.
+
+Scan the QR code to join our DingTalk group.
+
+![KAN-TTS DingTalk group](./resources/images/kantts_dinggroup.png =200x200)
